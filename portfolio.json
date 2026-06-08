@@ -1,0 +1,567 @@
+[
+{
+  "title": "ByteBlue — AI Audio Analysis Platform",
+  "type": "AI engineering",
+  "client": "personal project",
+  "date": "2026",
+  "summary": "Full-stack AI application that analyzes audio files and delivers objective acoustic metrics, AI-generated vocal coaching, and an interactive music theory chatbot — all grounded in real signal measurements.",
+  "images": [
+    "images/byteblue/dashboard-audio-upload.png",
+    "images/byteblue/piano-roll-visualization.png",
+    "images/byteblue/langgraph-workflow-diagram.png",
+    "images/byteblue/rag-chatbot-interface.png",
+    "images/byteblue/vocal-analysis-report.png"
+  ],
+  "actions": [
+    "Built a 7-node LangGraph workflow with conditional branching and a quality-check retry cycle orchestrating audio processing, RAG retrieval, and LLM summarization end-to-end",
+    "Exposed analysis logic as a Model Context Protocol (MCP) server with 4 tools, callable directly by Claude Desktop without touching the UI",
+    "Implemented YIN pitch detection, vibrato analysis with timestamps, and htdemucs vocal separation",
+    "Integrated OpenAI Whisper for audio transcription",
+    "Built a Synthesia-style piano roll visualization component in React + TypeScript",
+    "Developed a RAG chatbot grounded in both the audio analysis report and a music theory knowledge base using ChromaDB",
+    "Evaluated system with a 30-question golden dataset and an A/B experiment (RAG vs. no RAG)"
+  ],
+  "results": [
+    "RAG improved interpretation answers by +0.75 LLM-judge score over no-RAG baseline",
+    "Full evaluation results documented in EVALS.md",
+    "MCP integration enables Claude Desktop to call analysis tools directly without UI interaction",
+    "End-to-end pipeline from raw audio to structured coaching report fully automated"
+  ],
+  "tools": [
+    "React",
+    "TypeScript",
+    "FastAPI",
+    "LangGraph",
+    "ChromaDB",
+    "GPT-4o-mini",
+    "librosa",
+    "Docker",
+    "HuggingFace",
+    "Whisper",
+    "htdemucs"
+  ],
+  "keywords": [
+    "ai",
+    "audio analysis",
+    "langgraph",
+    "rag",
+    "mcp",
+    "full-stack",
+    "vocal coaching",
+    "music theory"
+  ],
+  "industries": [
+    "music technology",
+    "ai",
+    "developer tools"
+  ],
+  "use_cases": [
+    "audio analysis",
+    "ai pipeline",
+    "rag application",
+    "mcp server",
+    "full-stack ai app"
+  ],
+  "search_tags": [
+    "langgraph workflow",
+    "rag chatbot",
+    "audio ai",
+    "mcp server",
+    "vocal analysis",
+    "pitch detection",
+    "whisper transcription",
+    "llm evaluation",
+    "fastapi",
+    "chromadb",
+    "agentic ai"
+  ]
+},
+{
+  "title": "Meta Ads Analytics Dashboard",
+  "type": "analytics",
+  "client": "marketing agency (multi-client reporting)",
+  "industries": [
+    "e-commerce",
+    "digital marketing"
+  ],
+  "date": "2026-02-01",
+  "summary": "Built a custom dashboard to simplify Meta Ads performance tracking and improve client communication for a marketing agency.",
+  "images": [
+    "images/meta-ads-dashboard/dashboard-overview.png",
+    "images/meta-ads-dashboard/campaign-performance-chart.png",
+    "images/meta-ads-dashboard/ad-drill-down-view.png",
+    "images/meta-ads-dashboard/kpi-comparison-panel.png"
+  ],
+  "actions": [
+    "Designed and implemented a user-friendly dashboard UI for ad performance tracking",
+    "Integrated Meta Marketing API to sync real-time campaign data",
+    "Displayed key marketing KPIs in a clear and structured format",
+    "Enabled drill-down functionality to view individual ads with video, headline, body, and destination link",
+    "Added comparison features across different ads and campaigns",
+    "Implemented custom time range filtering for flexible analysis"
+  ],
+  "results": [
+    "Significantly improved client communication and transparency",
+    "Eliminated the need for manual report generation",
+    "Made ad performance data accessible and understandable for non-technical clients",
+    "Reduced reliance on Meta Ads Manager interface, which is complex and hard to navigate",
+    "Enabled agencies to manage and present data for multiple clients in one system"
+  ],
+  "tools": [
+    "Meta Marketing API",
+    "Python",
+    "Node.js"
+  ],
+  "keywords": [
+    "ads",
+    "dashboard",
+    "analytics",
+    "automation",
+    "marketing",
+    "reporting"
+  ],
+  "use_cases": [
+    "marketing analytics",
+    "ads management",
+    "client reporting",
+    "dashboard development"
+  ]
+},
+{
+  "title": "RoofHammer Website & Local Marketing Setup",
+  "type": "web development",
+  "client": "local service business (roofing company)",
+  "date": "2024",
+  "summary": "Built a full website and brand identity for a local roofing company and discovered the importance of SEO and marketing for client acquisition.",
+  "images": [
+    "images/roofhammer/homepage-design.png",
+    "images/roofhammer/logo-and-brand-identity.png",
+    "images/roofhammer/google-my-business-profile.png",
+    "images/roofhammer/business-card-design.png"
+  ],
+  "actions": [
+    "Created brand name (RoofHammer) and purchased domain",
+    "Designed logo, business cards, and branded materials",
+    "Built website from scratch using WordPress and Divi Builder",
+    "Set up hosting, optimized images, and structured website content",
+    "Wrote all website copy without prior industry knowledge",
+    "Set up Google My Business profile",
+    "Tested Google Ads campaigns for lead generation"
+  ],
+  "results": [
+    "Delivered a complete online presence (website + branding + local listing)",
+    "Gained hands-on experience in WordPress, hosting, and website optimization",
+    "Learned limitations of websites without traffic or marketing strategy",
+    "Identified SEO as a key driver for client acquisition",
+    "Transitioned into digital marketing and SEO as a result of this project"
+  ],
+  "tools": [
+    "WordPress",
+    "Divi Builder",
+    "Google Ads",
+    "Google My Business",
+    "Canva"
+  ],
+  "keywords": [
+    "website",
+    "branding",
+    "local business",
+    "wordpress",
+    "marketing"
+  ],
+  "use_cases": [
+    "website development",
+    "local business",
+    "branding",
+    "entry-level marketing"
+  ]
+},
+{
+  "title": "Ikigaipost SEO & Affiliate Blog",
+  "type": "seo",
+  "client": "affiliate content site (self-managed project)",
+  "date": "2025-01",
+  "summary": "Built and scaled an affiliate blog from scratch, improving domain authority and generating organic traffic through SEO and content strategy.",
+  "images": [
+    "images/ikigaipost/homepage-design.png",
+    "images/ikigaipost/domain-rating-growth-chart.png",
+    "images/ikigaipost/keyword-rankings-overview.png",
+    "images/ikigaipost/backlink-profile-ahrefs.png"
+  ],
+  "actions": [
+    "Built website using WordPress (Neve theme)",
+    "Designed layout and user experience",
+    "Created and published 15+ SEO-optimized articles",
+    "Conducted keyword research and competitor analysis (Ahrefs, Semrush)",
+    "Built 250+ backlinks to increase domain authority",
+    "Set up affiliate partnerships and tested multiple software tools",
+    "Created custom visuals using Canva",
+    "Implemented on-page and technical SEO improvements (site structure, speed, indexing)"
+  ],
+  "results": [
+    "Increased domain rating from 0 to 15",
+    "Achieved initial organic traffic (~200 users/month)",
+    "Successfully indexed and ranked new content",
+    "Built a fully functional affiliate content system from scratch",
+    "Developed strong SEO, content strategy, and analytics skills",
+    "Used this experience to secure a professional role in digital marketing"
+  ],
+  "tools": [
+    "WordPress",
+    "Ahrefs",
+    "Semrush",
+    "Canva",
+    "Elementor",
+    "Divi Builder"
+  ],
+  "keywords": [
+    "seo",
+    "affiliate",
+    "content",
+    "blog",
+    "backlinks",
+    "traffic"
+  ],
+  "use_cases": [
+    "seo",
+    "content marketing",
+    "affiliate marketing",
+    "website growth"
+  ]
+},
+{
+  "title": "SEO Growth & Performance Optimization — Harper's Bazaar KZ",
+  "type": "seo",
+  "client": "media company (fashion & lifestyle publishing)",
+  "date": "2023-2024",
+  "summary": "Drove organic growth and improved technical performance for Harper's Bazaar KZ through SEO strategy, content optimization, and analytics systems.",
+  "images": [
+    "images/harpers-bazaar-kz/organic-traffic-growth-ga4.png",
+    "images/harpers-bazaar-kz/pagespeed-before-after.png",
+    "images/harpers-bazaar-kz/power-bi-analytics-dashboard.png",
+    "images/harpers-bazaar-kz/search-console-performance.png"
+  ],
+  "actions": [
+    "Led SEO strategy including keyword research, content planning, and long-term growth roadmap",
+    "Conducted monthly keyword research and developed targeted content calendars",
+    "Monitored website health via Google Search Console (fixed indexation issues, 404 errors, technical SEO problems)",
+    "Improved PageSpeed score from 45 to 96 by optimizing JavaScript and performance",
+    "Built custom analytics dashboards in GA4, Yandex Metrica, and Power BI",
+    "Launched and optimized Instagram campaigns for special editorial projects",
+    "Performed SEO audits and continuously optimized on-page SEO",
+    "Implemented security improvements (2FA, user management in WordPress)"
+  ],
+  "results": [
+    "Increased organic traffic by 55.3% YoY",
+    "Targeted SEO articles averaged ~5,000 views each",
+    "Improved website performance significantly (PageSpeed 45 → 96)",
+    "Established long-term SEO growth system and analytics tracking",
+    "Improved indexation and reduced technical SEO errors"
+  ],
+  "tools": [
+    "Google Search Console",
+    "GA4",
+    "Yandex Metrica",
+    "Power BI",
+    "Ahrefs",
+    "Semrush",
+    "WordPress"
+  ],
+  "keywords": [
+    "seo",
+    "organic traffic",
+    "technical seo",
+    "content strategy",
+    "analytics"
+  ],
+  "industries": [
+    "media",
+    "publishing",
+    "fashion",
+    "lifestyle"
+  ],
+  "use_cases": [
+    "seo strategy",
+    "technical seo",
+    "content marketing",
+    "analytics dashboards"
+  ],
+  "search_tags": [
+    "organic traffic growth",
+    "seo optimization",
+    "technical seo fixes",
+    "page speed improvement",
+    "content seo strategy",
+    "ga4 dashboards",
+    "media seo"
+  ]
+},
+{
+  "title": "SEO Consulting & Digital Strategy — Esquire KZ",
+  "type": "seo",
+  "client": "media company (lifestyle publishing)",
+  "date": "2023-2024",
+  "summary": "Provided SEO consulting, contributed to product decisions, and supported website migration while identifying new digital revenue opportunities.",
+  "images": [
+    "images/esquire-kz/cms-migration-url-structure.png",
+    "images/esquire-kz/category-architecture-diagram.png",
+    "images/esquire-kz/ranked-article-search-console.png",
+    "images/esquire-kz/brand-book-assets.png"
+  ],
+  "actions": [
+    "Consulted editorial team on SEO best practices and content optimization",
+    "Designed category structure and URL hierarchy for improved SEO performance",
+    "Collaborated with developers on safe migration from WordPress to a custom-built CMS",
+    "Defined requirements for admin panel from both SEO and editorial perspectives",
+    "Proposed implementation of online magazine sales to unlock additional revenue streams",
+    "Compiled and managed brand book and organized brand assets for marketing campaigns",
+    "Managed software subscriptions and tools for the team",
+    "Wrote SEO-optimized articles that successfully ranked in search results"
+  ],
+  "results": [
+    "Improved site structure and SEO foundation during platform migration",
+    "Reduced SEO risks during CMS transition",
+    "Aligned editorial workflows with SEO best practices",
+    "Identified new monetization opportunity (online magazine sales)",
+    "Published articles that ranked and generated organic traffic",
+    "Improved organization of brand assets and internal workflows"
+  ],
+  "tools": [
+    "Google Search Console",
+    "Ahrefs",
+    "Semrush",
+    "WordPress",
+    "Custom CMS"
+  ],
+  "keywords": [
+    "seo",
+    "consulting",
+    "website migration",
+    "cms",
+    "content",
+    "digital strategy"
+  ],
+  "industries": [
+    "media",
+    "publishing",
+    "lifestyle"
+  ],
+  "use_cases": [
+    "seo consulting",
+    "website migration",
+    "technical seo",
+    "content optimization",
+    "digital strategy"
+  ],
+  "search_tags": [
+    "seo migration",
+    "cms seo",
+    "url structure",
+    "technical seo consulting",
+    "editorial seo",
+    "content ranking",
+    "digital monetization"
+  ]
+},
+{
+  "title": "SEO Growth & Content Operations — ELLE KZ",
+  "type": "seo",
+  "client": "media company (fashion & lifestyle publishing)",
+  "date": "2023-2024",
+  "summary": "Led SEO strategy, content operations, and team workflows to drive large-scale organic growth and significantly improve engagement metrics.",
+  "images": [
+    "images/elle-kz/traffic-growth-chart-ga4.png",
+    "images/elle-kz/content-calendar-notion.png",
+    "images/elle-kz/keyword-research-ahrefs.png",
+    "images/elle-kz/engagement-metrics-before-after.png"
+  ],
+  "actions": [
+    "Led SEO strategy including keyword research, search intent alignment, and trend analysis",
+    "Identified trending topics and improved topical authority across content clusters",
+    "Developed and executed content calendars aligned with search demand",
+    "Managed and trained a team of SEO editors, including onboarding and performance guidance",
+    "Standardized editorial workflows to ensure consistent SEO quality across all content",
+    "Built a Notion workspace to streamline content production and team collaboration",
+    "Collaborated with cross-functional teams (editors, developers, designers)",
+    "Integrated modern tools into workflows (AI image generators, grammar tools, SEO plugins, automation tools)",
+    "Optimized on-page SEO, including internal linking and content structure",
+    "Monitored content performance and continuously improved strategy based on data"
+  ],
+  "results": [
+    "Increased organic traffic from 639,929 to 1,238,563 YoY",
+    "Improved engagement time from 55 seconds to 1 minute 30 seconds",
+    "Scaled content production while maintaining SEO quality",
+    "Improved content relevance and audience engagement",
+    "Built a structured and scalable editorial workflow system"
+  ],
+  "tools": [
+    "Ahrefs",
+    "Semrush",
+    "Notion",
+    "WordPress",
+    "AI tools (Midjourney, content tools)",
+    "SEO plugins"
+  ],
+  "keywords": [
+    "seo",
+    "content strategy",
+    "organic growth",
+    "editorial",
+    "workflow",
+    "team management"
+  ],
+  "industries": [
+    "media",
+    "publishing",
+    "fashion",
+    "lifestyle"
+  ],
+  "use_cases": [
+    "seo strategy",
+    "content marketing",
+    "team leadership",
+    "workflow optimization"
+  ],
+  "search_tags": [
+    "seo growth",
+    "organic traffic scaling",
+    "content operations",
+    "editorial seo",
+    "team management",
+    "topical authority",
+    "content systems",
+    "search intent optimization"
+  ]
+},
+{
+  "title": "Full-Service Digital Marketing — Interior Design Studio (US)",
+  "type": "marketing",
+  "client": "interior design studio (local business, US)",
+  "date": "2025",
+  "summary": "Managed SEO, social media, and digital marketing for a US-based interior design business, focusing on building a strong marketing foundation and improving client processes.",
+  "images": [
+    "images/interior-design-studio/website-before-after-optimization.png",
+    "images/interior-design-studio/google-my-business-listings.png",
+    "images/interior-design-studio/social-media-content-templates.png",
+    "images/interior-design-studio/marketing-campaign-visuals.png"
+  ],
+  "actions": [
+    "Optimized website structure, navigation, and key pages to improve user experience",
+    "Set up and optimized Google My Business listings for multiple locations (Florida, Philadelphia)",
+    "Created social media content, captions, and visual templates",
+    "Handled content creation including basic videography and editing for marketing use",
+    "Improved client communication by introducing more structured discussions and expectations"
+  ],
+  "results": [
+    "Established foundational digital marketing system (SEO, social media, email)",
+    "Improved local presence through Google My Business optimization",
+    "Developed reusable content and marketing templates"
+  ],
+  "tools": [
+    "Google My Business",
+    "SquareSpace",
+    "Canva",
+    "Email marketing tools",
+    "Social media platforms"
+  ],
+  "keywords": [
+    "local seo",
+    "social media",
+    "content",
+    "marketing"
+  ],
+  "industries": [
+    "interior design",
+    "local business",
+    "home services"
+  ],
+  "use_cases": [
+    "social media marketing",
+    "content creation",
+    "small business marketing"
+  ],
+  "search_tags": [
+    "local seo setup",
+    "google my business",
+    "small business marketing",
+    "content creation",
+    "social media management",
+    "client communication"
+  ]
+},
+{
+  "title": "Growth, CRM & Marketing System — L.I.G. Sports Group",
+  "type": "marketing",
+  "client": "sports advisory business (coaching & consulting)",
+  "date": "2025",
+  "summary": "Built and optimized a full marketing and CRM system, improving lead conversion, communication, and content distribution across multiple channels.",
+  "images": [
+    "images/lig-sports-group/email-campaign-open-rate-stats.png",
+    "images/lig-sports-group/gohighlevel-crm-pipeline.png",
+    "images/lig-sports-group/social-media-content-samples.png",
+    "images/lig-sports-group/lead-funnel-before-after.png"
+  ],
+  "actions": [
+    "Set up and optimized email marketing campaigns using GoHighLevel",
+    "Achieved 25–30% open rates across email campaigns",
+    "Supported lead generation funnel resulting in hundreds of booked consultations",
+    "Managed social media content across Instagram, LinkedIn, and Facebook",
+    "Repurposed content across platforms using social media planning tools",
+    "Developed consistent visual branding and content style for social media",
+    "Created content based on existing materials (Substack → social media posts)",
+    "Built CRM systems using Notion and later migrated workflows into GoHighLevel",
+    "Identified critical issue where 20–30% of leads were being lost due to poor system design",
+    "Solved lead loss problem by improving communication flow and ensuring all inquiries reached email",
+    "Assisted in creating a course / learning system within GoHighLevel",
+    "Reduced tool fragmentation by consolidating systems (HubSpot + Notion → GoHighLevel)"
+  ],
+  "results": [
+    "Achieved strong email performance (25–30% open rates)",
+    "Generated hundreds of booked consultations through email funnel",
+    "Recovered 20–30% of lost leads by fixing system communication gaps",
+    "Improved lead tracking and visibility across the funnel",
+    "Built a structured and scalable CRM and marketing system",
+    "Established consistent social media presence and content strategy"
+  ],
+  "tools": [
+    "GoHighLevel",
+    "Notion",
+    "HubSpot",
+    "Social media scheduling tools",
+    "Instagram",
+    "LinkedIn",
+    "Facebook"
+  ],
+  "keywords": [
+    "crm",
+    "email marketing",
+    "lead generation",
+    "automation",
+    "social media",
+    "growth"
+  ],
+  "industries": [
+    "sports",
+    "coaching",
+    "consulting",
+    "education"
+  ],
+  "use_cases": [
+    "crm setup",
+    "email marketing",
+    "lead generation",
+    "marketing automation",
+    "social media management"
+  ],
+  "search_tags": [
+    "crm optimization",
+    "lead funnel",
+    "email marketing performance",
+    "lead recovery",
+    "marketing automation",
+    "content repurposing",
+    "gohighlevel",
+    "sales funnel"
+  ]
+}
+]

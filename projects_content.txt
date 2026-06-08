@@ -1,0 +1,392 @@
+============================================================
+PORTFOLIO PROJECTS — EDITABLE TEXT EXPORT
+Nazik Askarbek | nazik.askarbek@gmail.com
+============================================================
+Edit this file freely, then paste updated content back into index.html PROJECTS array.
+Fields: TITLE, CLIENT, DATE, TYPE, STAT, SUMMARY, ACTIONS (bullet list), RESULTS (bullet list), PUBLISHED (links), TOOLS (comma-separated)
+============================================================
+
+
+────────────────────────────────────────────────────────────
+PROJECT 1
+────────────────────────────────────────────────────────────
+TITLE:   ByteBlue — AI Audio Analysis Platform
+CLIENT:  Personal project
+DATE:    2026
+TYPE:    AI engineering
+STAT:    +0.75 | RAG judge score improvement
+
+SUMMARY:
+Full-stack AI application that analyzes audio files and delivers objective acoustic metrics, AI-generated vocal coaching, and an interactive music theory chatbot — all grounded in real signal measurements.
+
+WHAT I DID:
+- Built a 7-node LangGraph workflow with conditional branching and a quality-check retry cycle orchestrating audio processing, RAG retrieval, and LLM summarization end-to-end
+- Exposed analysis logic as a Model Context Protocol (MCP) server with 4 tools, callable directly by Claude Desktop without touching the UI
+- Implemented YIN pitch detection, vibrato analysis with timestamps, and htdemucs vocal separation
+- Integrated OpenAI Whisper for audio transcription
+- Built a Synthesia-style piano roll visualization in React + TypeScript
+- Developed a RAG chatbot grounded in the audio report and a music theory knowledge base (ChromaDB)
+- Evaluated with a 30-question golden dataset and an A/B experiment (RAG vs. no RAG)
+
+RESULTS:
+- RAG improved interpretation answers by +0.75 LLM-judge score over no-RAG baseline
+- MCP integration enables Claude Desktop to call analysis tools directly without UI interaction
+- End-to-end pipeline from raw audio to structured coaching report fully automated
+
+TOOLS: LangGraph, ChromaDB, GPT-4o-mini, Whisper, librosa, htdemucs, Docker
+
+
+────────────────────────────────────────────────────────────
+PROJECT 2
+────────────────────────────────────────────────────────────
+TITLE:   Meta Ads Analytics Dashboard
+CLIENT:  Marketing agency (multi-client reporting)
+DATE:    Feb 2026
+TYPE:    analytics
+STAT:    (none)
+
+SUMMARY:
+Meta Ads Manager is cluttered, confusing, and nearly impossible to share with clients. I built a clean dashboard that pulls live campaign data via API and presents exactly what an agency client needs — without ever touching Meta's UI.
+
+WHAT I DID:
+- Identified the core agency problem: giving clients Meta Ads access is a permissions nightmare, and Meta Ads Manager is too complex for non-technical stakeholders
+- Defined the metrics that actually matter to clients and cut everything else
+- Built a campaign overview with live KPIs pulled directly from the Meta Marketing API
+- Designed an ad-level drill-down: click any ad to instantly see the creative (image or video), copy, stats, and destination link in one clean view — something Meta buries behind an 'Edit' flow
+- Navigated Meta's inconsistent creative API — built fallback logic to handle cases where the API returns a video ID (full playback), a low-quality thumbnail, ensuring every ad displays something meaningful regardless of Meta's unpredictable response
+- Added a calendar date picker for flexible time range analysis
+- Made the dashboard fully shareable — clients get a clean link, no Meta account or permissions needed
+
+RESULTS:
+- Eliminated the need to grant clients Meta Ads Manager access entirely
+- Non-technical clients can now review and understand ad performance independently
+- Removed the manual reporting step — data is always live and up to date
+
+TOOLS: Meta Marketing API, Claude Code, Vercel
+
+
+────────────────────────────────────────────────────────────
+PROJECT 3
+────────────────────────────────────────────────────────────
+TITLE:   RoofHammer Website & Local Marketing
+CLIENT:  Local roofing company
+DATE:    2024
+TYPE:    web development
+STAT:    (none)
+
+SUMMARY:
+Built a full website and brand identity for a local roofing company and discovered the importance of SEO and marketing for client acquisition.
+
+WHAT I DID:
+- Created brand name (RoofHammer) and purchased domain
+- Designed logo, business cards, and branded materials
+- Built website from scratch using WordPress and Divi Builder
+- Set up hosting, optimized images, and structured website content
+- Wrote all website copy without prior industry knowledge
+- Set up Google My Business profile
+- Tested Google Ads campaigns for lead generation
+
+RESULTS:
+- Delivered a complete online presence (website + branding + local listing)
+- Gained hands-on experience in WordPress, hosting, and website optimization
+- Identified SEO as a key driver for client acquisition
+- Transitioned into digital marketing and SEO as a result of this project
+
+TOOLS: WordPress, Divi Builder, Google Ads, Google My Business, Canva
+
+
+────────────────────────────────────────────────────────────
+PROJECT 4
+────────────────────────────────────────────────────────────
+TITLE:   Ikigaipost — SEO & Product Review Blog
+CLIENT:  Self-initiated personal project
+DATE:    2025
+TYPE:    seo
+STAT:    0 → 15 | domain rating growth
+
+SUMMARY:
+Built and ran Ikigaipost entirely independently — design, SEO, content, and site architecture. A self-directed project that became a real testing ground: articles still ranking, sponsorship inquiries received, and an affiliate sale made, all while the AI tools space was just beginning to take shape.
+
+WHAT I DID:
+- Built the website in WordPress and redesigned it many times — iterating on layout, typography, and structure until it looked right
+- Learned SEO hands-on while building: keyword research, content structure, internal linking, on-page optimization, technical SEO
+- Developed a structured product review format inspired by G2 and Bloomberg — evaluating tools with objective criteria rather than surface-level takes
+- Researched and tested AI tools (video editors, productivity software, etc.) in the early days of ChatGPT to stay ahead of a fast-moving space
+- Published 15+ SEO-optimized articles — in-depth guides and comparative reviews
+- Built 250+ backlinks to grow domain authority from 0 to 15
+- Set up affiliate partnerships across multiple software categories
+
+RESULTS:
+- Grew domain rating from 0 to 15 through link building
+- Achieved ~200 monthly organic visitors
+- Received sponsorship proposals from software companies — validation of content quality and audience relevance
+- Made an affiliate sale by referring a client to GoHighLevel
+- Published articles continue to rank and generate organic traffic
+
+PUBLISHED WORK:
+- Linktree Ultimate Guide | Ikigaipost | https://ikigaipost.com/linktree/linktree-ultimate-guide/
+- Best AI Video Editing Tools | Ikigaipost | https://ikigaipost.com/ai/best-ai-video-editing-tools/
+
+TOOLS: WordPress, Ahrefs, Semrush, Elementor, Canva
+
+
+────────────────────────────────────────────────────────────
+PROJECT 5
+────────────────────────────────────────────────────────────
+TITLE:   SEO & Performance — Harper's Bazaar KZ
+CLIENT:  Media company (fashion & lifestyle)
+DATE:    2023–2024
+TYPE:    seo
+STAT:    +114% | growth in 6 months (265K → 568K/mo)
+
+SUMMARY:
+Grew Harper's Bazaar KZ from 265K to 568K monthly visits in 6 months. Identified untapped content verticals for a local Kazakhstani audience, launched them, and trained a journalist whose articles alone drove up to 22% of total organic traffic.
+
+WHAT I DID:
+- Developed full SEO and content strategy including niche identification, keyword planning, and editorial roadmap
+- Identified high-traffic content opportunities — launched astrology, numerology, and Kazakhstani local content verticals which became top traffic drivers
+- Managed and trained a journalist to produce SEO-optimized articles: 5 articles/week generating up to 22% of total organic traffic despite representing only 3% of total content volume
+- Monitored website health via Google Search Console — fixed indexation issues, 404 errors, and crawl anomalies
+- Improved PageSpeed score from 45 to 96 through JavaScript optimization
+- Built custom analytics dashboards in Yandex Metrica and Power BI for editorial and sales teams
+- Conducted competitor analysis and content gap research
+- Integrated Midjourney and other AI tools for unique visual content production
+- Launched and optimized Instagram campaigns for editorial projects
+
+RESULTS:
+- Grew monthly visits from 265,000 to 568,000 — a +114% increase achieved within 6 months through strategic content repositioning and SEO execution
+- Organic traffic increased +55% year over year
+- One journalist producing 3% of total content volume drove up to 22% of organic traffic at peak
+- Content created under my management continues to rank in top entry pages 1.5 years after leaving
+- After departure, monthly traffic dropped from 568K to 82K — demonstrating the direct impact of the SEO strategy on sustained growth
+- Geopolitical pivot: successfully repositioned from Russian-heavy audience to Kazakhstani local readers, opening new advertiser-relevant traffic segment
+
+TOOLS: Google Search Console, Yandex Metrica, Power BI, Ahrefs, Semrush, WordPress, Midjourney
+
+
+────────────────────────────────────────────────────────────
+PROJECT 6
+────────────────────────────────────────────────────────────
+TITLE:   Content & Product Strategy — Esquire KZ
+CLIENT:  Media company (lifestyle publishing)
+DATE:    2023–2024
+TYPE:    seo
+STAT:    ~5K/mo | visits per authored article
+
+SUMMARY:
+Guided Esquire KZ across three areas — site architecture, editorial product, and content strategy. Served as the connective layer between journalists who didn't know what they needed and developers who didn't know how to build it.
+
+WHAT I DID:
+- Acted as bridge between editorial team and developers — translated content and publishing needs into technical specifications neither side could define alone
+- Designed journalist admin panel from scratch — mapped content editor fields, header structure, URL inputs, and meta fields based on editorial workflows
+- Organized site architecture, category hierarchy, and rubric structure so articles could be published correctly from day one
+- Managed 10,000+ page migration from WordPress to custom CMS — preserving rankings throughout
+- Identified untapped content verticals — wrote articles on Kazakhstani business figures and Korean dramas to validate demand before pitching to the editorial team
+- Proposed online magazine sales as a new digital revenue stream
+
+RESULTS:
+- Platform migration of 10,000+ pages completed with minimal ranking disruption
+- Both personally written articles ranked in top positions and sustained ~5,000 monthly visits each
+- Entertainment vertical later adopted by the editorial team and became a consistent traffic driver
+- New revenue stream (online magazine sales) proposed and presented to leadership
+
+PUBLISHED WORK:
+- 5 самых богатых людей Казахстана | Esquire KZ | https://esquire.kz/samye-bogatye-ljudi-v-kazahstane
+- Лучшие корейские дорамы 2024 | Esquire KZ | https://esquire.kz/luchshih-korejskih-doram-2024-goda
+
+TOOLS: WordPress, Custom CMS, Ahrefs, Semrush
+
+
+────────────────────────────────────────────────────────────
+PROJECT 7
+────────────────────────────────────────────────────────────
+TITLE:   SEO Growth & Content Ops — ELLE KZ
+CLIENT:  Media company (fashion & lifestyle)
+DATE:    2024
+TYPE:    seo
+STAT:    +94.5% | organic traffic YoY
+
+SUMMARY:
+Grew ELLE KZ organic traffic +94.5% YoY in a year when every other channel fell — paid (-37%), social (-74%), referral (-80%). SEO was the only thing keeping overall traffic in positive territory (+12.4% YoY).
+
+WHAT I DID:
+- Built topical authority strategy and conducted ongoing keyword research to find low-competition, high-traffic opportunities for the local market
+- Organized editorial workflow to ensure every published article met technical SEO standards — structure, internal linking, meta tags, heading hierarchy
+- Improved content engagement by directing editors to enrich articles with high-quality stock images and Midjourney-generated visuals
+- Monitored technical site health — crawl errors, indexation issues, Core Web Vitals
+- Identified and neutralized a security breach: detected spam backlinks and brute-force login attempts (different accounts every 10 seconds), implemented 2FA, added WordPress autolog, and directed developers to relocate the login page and remove it from robots.txt
+- Built Power BI and Yandex Metrica dashboards to track SEO performance and report ROI to leadership
+
+RESULTS:
+- Monthly visits grew from 159K to 247K (+55%) in 7 months
+- Organic traffic +94.5% YoY while every other channel declined simultaneously
+- Overall traffic grew +12.4% YoY despite paid (-37%), social (-74%), and referral (-80%) all falling
+- SEO-driven visits doubled from 53K to 112K monthly average
+- Average engagement time increased from 50 sec to 1 min 30 sec (+80%) — through visual content improvements and hands-on editorial coaching: reviewing articles sentence-by-sentence and directing writers on how to make text genuinely interesting to read
+- Security intervention protected site integrity and prevented potential ranking loss from spam backlink attack
+
+TOOLS: Ahrefs, Semrush, Power BI, Yandex Metrica, WordPress, Midjourney
+
+
+────────────────────────────────────────────────────────────
+PROJECT 8
+────────────────────────────────────────────────────────────
+TITLE:   Digital Marketing — Interior Design Studio (US)
+CLIENT:  Interior design studio, US
+DATE:    2025
+TYPE:    marketing
+STAT:    (none)
+
+SUMMARY:
+Managed SEO, social media, and digital marketing for a US-based interior design business, focusing on building a strong marketing foundation.
+
+WHAT I DID:
+- Optimized website structure, navigation, and key pages to improve user experience
+- Set up and optimized Google My Business listings for multiple locations (Florida, Philadelphia)
+- Created social media content, captions, and visual templates
+- Handled content creation including basic videography and editing
+
+RESULTS:
+- Established foundational digital marketing system (SEO, social media, email)
+- Improved local presence through Google My Business optimization
+- Developed reusable content and marketing templates
+
+TOOLS: Google My Business, Wix, Canva
+
+
+────────────────────────────────────────────────────────────
+PROJECT 9
+────────────────────────────────────────────────────────────
+TITLE:   CRM & Marketing System — L.I.G. Sports Group
+CLIENT:  Sports advisory (coaching & consulting)
+DATE:    2025
+TYPE:    marketing
+STAT:    25–30% | email open rate achieved
+
+SUMMARY:
+The client was losing leads without knowing it — contact forms across his CoachIQ site were silently dropping submissions because half weren't connected to anything. I audited the entire setup, closed the gaps, recovered the lost contacts, and rebuilt his marketing system from the ground up.
+
+WHAT I DID:
+- Audited the site and discovered that multiple contact forms were not connected to the CRM — leads were filling out forms and disappearing with no follow-up
+- Fixed all form connections and routed every submission into GoHighLevel, closing the lead loss gap entirely
+- Built a list of all previously lost leads and launched dedicated re-engagement email campaigns to recover them
+- Designed email campaigns and sequences from scratch — including automated double-sends for non-openers and follow-up flows for interested leads
+- Repurposed the client's entire Substack blog archive into social content for Instagram and LinkedIn
+- Consolidated fragmented tools (HubSpot + Notion) into a single GoHighLevel CRM, merging all contacts into one clean pipeline
+- Used GoHighLevel to publish social posts across platforms, eliminating the need for separate social media tools and reducing tool spend
+- Actively managed the sales pipeline — flagging specific leads and prompting the client to follow up personally
+
+RESULTS:
+- Recovered 20–30% of leads that were previously lost due to disconnected forms
+- Achieved 25–30% email open rates
+- Generated hundreds of booked consultations through email sequences
+- Consolidated three tools into one, reducing operational complexity and cost
+
+TOOLS: GoHighLevel, HubSpot, Notion, Substack
+
+
+────────────────────────────────────────────────────────────
+PROJECT 10
+────────────────────────────────────────────────────────────
+TITLE:   Web Design & Development — Bear Ellis
+CLIENT:  Personal wardrobe advisory
+DATE:    2025
+TYPE:    web development
+STAT:    (none)
+LIVE SITE: https://bearellis.com
+
+SUMMARY:
+Designed and built a full website for a premium wardrobe advisory brand serving business executives.
+
+WHAT I DID:
+- Designed full website UI — layout, typography, color scheme, and visual identity
+- Built and deployed the site on Hostinger using Python
+- Structured pages for conversion — services, process, lookbook, testimonials, and contact
+
+RESULTS:
+- Delivered a complete, live client website matching premium brand positioning
+
+TOOLS: Python, Hostinger, Figma
+
+
+────────────────────────────────────────────────────────────
+PROJECT 11
+────────────────────────────────────────────────────────────
+TITLE:   Web Design & Local SEO — Half Moon Bay Marina
+CLIENT:  Deep-water marina, Hudson River NY
+DATE:    2025
+TYPE:    seo
+STAT:    (none)
+
+SUMMARY:
+Designed a landing page and grew local search visibility for a marina competing against Manhattan-area alternatives.
+
+WHAT I DID:
+- Designed and built a full landing page — approved by client
+- Conducted local keyword research targeting Hudson River and NYC boating audience
+- Wrote location-targeted articles optimized for local search queries
+- Structured content to capture searchers comparing marina options near Manhattan
+
+RESULTS:
+- Landing page designed, presented, and approved by client
+- Local content published targeting high-intent marina searchers in the NYC area
+
+TOOLS: Ahrefs, WordPress, Figma
+
+
+============================================================
+NEW PROJECT (TO BE ADDED)
+============================================================
+
+────────────────────────────────────────────────────────────
+PROJECT 12
+────────────────────────────────────────────────────────────
+TITLE:   Paid Ads & Analytics Setup — MVK Rental
+CLIENT:  Vehicle rental company
+DATE:    2025
+TYPE:    analytics
+STAT:    (none)
+
+SUMMARY:
+Built a structured Google Ads campaign and full event tracking system for a vehicle rental company.
+
+WHAT I DID:
+- Structured Google Ads campaign with intent-based ad groups — separate groups for SUVs, pickups, and other vehicle categories
+- Added negative keywords to prevent budget waste on irrelevant searches
+- Wrote ad headlines optimized for each vehicle category
+- Set up full event tracking via Google Tag Manager — thank you page conversions, category clicks, and user interactions across the site
+
+RESULTS:
+- Campaign architecture and tracking fully built and ready for launch
+- Event tracking implemented end-to-end — all key conversion points covered
+
+TOOLS: Google Ads, Google Tag Manager, GA4
+
+
+============================================================
+NEW PROJECT (TO BE ADDED)
+============================================================
+
+────────────────────────────────────────────────────────────
+PROJECT 13 — DRAFT
+────────────────────────────────────────────────────────────
+TITLE:   Picnic — Festival Event Company
+CLIENT:  [fill in]
+DATE:    [fill in]
+TYPE:    [marketing / web development / other]
+STAT:    [fill in key metric, or leave blank]
+
+SUMMARY:
+[Write 2-3 sentences about what this project was and what you accomplished]
+
+WHAT I DID:
+- [UX/UI feedback on Figma designs]
+- [Marketing assets organization]
+- [Tech subscriptions management]
+- [add more...]
+
+RESULTS:
+- [fill in]
+
+TOOLS: Figma, [add more...]
+============================================================
